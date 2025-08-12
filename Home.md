@@ -1,5 +1,3 @@
-# SKKG Data Pipeline Documentation
-
 Welcome to the documentation for the **SKKG Pipeline**.  
 This wiki describes the design, components, and operation of the pipeline used to extract, transform, enrich, and publish cultural heritage data from the SKKG collection. It is intended for both technical users who may wish to reuse or adapt parts of the pipeline, and non-technical readers who want to understand how the system works.
 
