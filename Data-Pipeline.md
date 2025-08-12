@@ -22,7 +22,7 @@ This design brings several important advantages. Most notably, it makes the stat
 
 Finally, this approach is especially suitable for cultural institutions, where technical resources may be limited. The simplicity, reproducibility, and maintainability of a file-based pipeline make it a robust solution that can be operated and understood even in environments without a dedicated IT team.
 
-## The ETL Steps
+## ETL Steps
 
 The data pipeline begins by retrieving content from MuseumPlus. This is done via the system's built-in API, which returns the data in XML format. MuseumPlus organises its content into individual Modules, each covering a specific type of information such as objects, people, or exhibitions. Within each Module, individual records are called Items. During the extract phase, every item from each Module is retrieved and stored as a separate XML file. Each of these files represents one object, person, exhibition, or similar entity, and provides structured metadata that forms the foundation for the later stages of the pipeline. MuseumPlus also uses Vocabularies to standardise recurring fields such as object categories, materials, and geographic locations. These Vocabularies are accessed through a separate API method and processed by the pipeline in the same way as other data items.
 
