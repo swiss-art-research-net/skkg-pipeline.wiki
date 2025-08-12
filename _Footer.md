@@ -1,0 +1,1 @@
+This documentation is part of the SKKG Pipeline project maintained by the Swiss Art Research Infrastructure (SARI).
