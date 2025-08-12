@@ -49,4 +49,3 @@ Where possible, technical terms are explained on first use, and implementation d
 - [CIDOC-CRM](http://www.cidoc-crm.org/)
 
 
-*This documentation is part of the SKKG Pipeline project maintained by the Swiss Art Research Infrastructure (SARI).*
