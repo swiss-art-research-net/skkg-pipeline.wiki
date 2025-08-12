@@ -19,12 +19,12 @@ At a high level, the pipeline:
 
 The wiki is structured to follow the main stages and components of the pipeline:
 
-- [The Data Pipeline](link-to-page) — General introduction to the concept and the SKKG-specific setup.  
-- [Design Considerations](link-to-page) — Architectural choices and rationale.  
-- [ETL Steps](link-to-page) — Detailed description of extraction, transformation, and loading processes.  
-- [Images and IIIF](link-to-page) — How images are processed and integrated using the IIIF framework.  
-- [Tools Used](link-to-page) — Key tools and libraries in the pipeline, including Task, Python, X3ML, ResearchSpace, Blazegraph, and Prometheus.  
-- [Components](link-to-page) — Detailed breakdown of each technical component, including:
+- [The Data Pipeline](data-pipeline) — General introduction to the concept and the SKKG-specific setup.  
+- [Design Considerations](design-consideration) — Architectural choices and rationale.  
+- [ETL Steps](pipeline-steps) — Detailed description of extraction, transformation, and loading processes.  
+- [Images and IIIF](images-and-iiif) — How images are processed and integrated using the IIIF framework.  
+- [Tools Used](tools-used) — Key tools and libraries in the pipeline, including Task, Python, X3ML, ResearchSpace, Blazegraph, and Prometheus.  
+- [Components](components) — Detailed breakdown of each technical component, including:
   - Data Retrieval from MuseumPlus  
   - Conversion to RDF  
   - Internal Data Ingest  
