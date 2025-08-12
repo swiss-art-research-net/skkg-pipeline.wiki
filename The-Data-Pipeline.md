@@ -1,5 +1,3 @@
-# The Data Pipeline
-
 ## Overview
 
 A data pipeline is a series of steps that move and process data from one place to another. In this context, it involves retrieving data from a source, performing transformations such as cleaning or converting the data into a different format, enriching it with additional information, and finally storing it in a designated output. This process is commonly referred to as ETL, which stands for:
