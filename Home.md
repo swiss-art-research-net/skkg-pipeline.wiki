@@ -17,12 +17,12 @@ At a high level, the pipeline:
 
 The wiki is structured to follow the main stages and components of the pipeline:
 
-- [The Data Pipeline](data-pipeline) — General introduction to the concept and the SKKG-specific setup, including
-  - [Design Considerations](data-pipeline#design-considerations) — Architectural choices and rationale.  
+- [The Data Pipeline](https://github.com/swiss-art-research-net/skkg-pipeline/wiki/1.-Data-Pipeline) — General introduction to the concept and the SKKG-specific setup, including
+  - [Design Considerations](https://github.com/swiss-art-research-net/skkg-pipeline/wiki/1.-Data-Pipeline#design-considerations) — Architectural choices and rationale.  
   - [ETL Steps](data-pipeline#pipeline-steps) — Detailed description of extraction, transformation, and loading processes.  
-  - [Images and IIIF](data-pipeline#images-and-iiif) — How images are processed and integrated using the IIIF framework.  
-- [Tools Used](tools-used) — Key tools and libraries in the pipeline, including Task, Python, X3ML, ResearchSpace, Blazegraph, and Prometheus.  
-- [Components](components) — Detailed breakdown of each technical component, including:
+  - [Images and IIIF](https://github.com/swiss-art-research-net/skkg-pipeline/wiki/1.-Data-Pipeline#images-and-iiif) — How images are processed and integrated using the IIIF framework.  
+- [Tools Used](https://github.com/swiss-art-research-net/skkg-pipeline/wiki/2.-Tools-Used) — Key tools and libraries in the pipeline, including Task, Python, X3ML, ResearchSpace, Blazegraph, and Prometheus.  
+- [Components](https://github.com/swiss-art-research-net/skkg-pipeline/wiki/3.-Components) — Detailed breakdown of each technical component, including:
   - Data Retrieval from MuseumPlus  
   - Conversion to RDF  
   - Internal Data Ingest  
